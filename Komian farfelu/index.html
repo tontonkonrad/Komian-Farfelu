@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Komian Farfelu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icons/komian_icon.png" type="image/png">
+</head>
+<body>
+  <main>
+    <h1>Le Komian Farfelu</h1>
+    <div id="card-area">
+      <img id="card-icon" src="assets/icons/komian_icon.png" alt="Carte tirée" />
+    </div>
+    <button id="draw-btn" aria-label="Tirer une carte du Komian">Tirer une carte</button>
+  </main>
+  <script src="script.js"></script>
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./service-worker.js')
+      .then(() => console.log("✅ Service Worker enregistré"))
+      .catch(err => console.error("❌ Erreur SW :", err));
+  }
+  </script>
+</body>
+</html>

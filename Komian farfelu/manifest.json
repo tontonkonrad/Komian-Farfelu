@@ -1,0 +1,16 @@
+{
+  "name": " Komian Farfelu",
+  "short_name": "Komian",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF8200",
+  "icons": [
+    {
+      "src": "assets/icons/komian_icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
